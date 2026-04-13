@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLAMES - Discover Your Destiny</title>
+    <meta name="description" content="Predict your relationship with the classic FLAMES game. Friends, Love, Affection, Marriage, Enemies, or Siblings? Find out now!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header>
+            <h1 class="glow-text">FLAMES</h1>
+            <p class="subtitle">The classic relationship predictor, reimagined.</p>
+        </header>
+
+        <section class="game-card glass" id="input-section">
+            <div class="input-group">
+                <label for="name1">Your Name</label>
+                <input type="text" id="name1" placeholder="Enter first name..." autocomplete="off">
+            </div>
+            <div class="input-group">
+                <label for="name2">Partner's Name</label>
+                <input type="text" id="name2" placeholder="Enter second name..." autocomplete="off">
+            </div>
+            <button id="play-btn" class="primary-btn">Play FLAMES</button>
+        </section>
+
+        <section class="game-card glass hidden" id="logic-section">
+            <div class="names-display">
+                <div id="processed-name1" class="name-pill"></div>
+                <div class="vs">vs</div>
+                <div id="processed-name2" class="name-pill"></div>
+            </div>
+            
+            <div class="count-display">
+                <span class="count-label">Magic Count:</span>
+                <span id="final-count" class="count-number">0</span>
+            </div>
+
+            <div class="flames-container" id="flames-container">
+                <div class="flames-letter" data-letter="F" title="Friends">F</div>
+                <div class="flames-letter" data-letter="L" title="Love">L</div>
+                <div class="flames-letter" data-letter="A" title="Affection">A</div>
+                <div class="flames-letter" data-letter="M" title="Marriage">M</div>
+                <div class="flames-letter" data-letter="E" title="Enemies">E</div>
+                <div class="flames-letter" data-letter="S" title="Siblings">S</div>
+            </div>
+
+            <div class="step-explanation" id="step-info">
+                Eliminating common letters...
+            </div>
+        </section>
+
+        <section class="game-card glass hidden" id="result-section">
+            <h2 class="result-title">Relationship Result</h2>
+            <div class="result-display">
+                <div id="result-letter" class="winner-letter">L</div>
+                <div id="result-meaning" class="winner-meaning">LOVE</div>
+            </div>
+            <p id="result-desc" class="result-desc">A cosmic connection awaits!</p>
+            <div class="action-btns">
+                <button id="reset-btn" class="secondary-btn">Play Again</button>
+                <button id="share-btn" class="share-btn">Share Result</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass footer">
+        <p>&copy; 2026 FLAMES Predictor • Elegant Design</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
